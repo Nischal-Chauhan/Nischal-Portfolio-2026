@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nischal Chauhan — AI &amp; Python Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Nischal Chauhan, an AI &amp; Python Developer based in Ahmedabad, Gujarat, India. Specializing in Machine Learning, Computer Vision, Backend APIs, and Linux Deployment."
+  />
+  <meta name="author" content="Nischal Chauhan" />
+  <meta name="theme-color" content="#060913" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nischal Chauhan — AI &amp; Python Developer" />
+  <meta
+    property="og:description"
+    content="AI &amp; Python Developer building machine learning systems, computer vision solutions, and reliable backend deployments."
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Responsive Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Nischal Chauhan Home">
+        <span class="nav-logo-mark" aria-hidden="true">NC</span>
+        <span>Nischal Chauhan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="assets/resume/Nischal_Chauhan_Resume.pdf"
+          download
+          class="btn btn-secondary"
+          aria-label="Download Resume PDF"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Resume
+        </a>
+      </div>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#education" class="nav-link">Education</a>
+    <a href="#certifications" class="nav-link">Certifications</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <div class="mobile-menu-cta">
+      <a href="assets/resume/Nischal_Chauhan_Resume.pdf" download class="btn btn-primary">
+        Download Resume
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Available for AI &amp; Python Opportunities
+          </span>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Nischal Chauhan</span>
+          </h1>
+
+          <p class="hero-role">AI &amp; Python Developer</p>
+
+          <p class="hero-description">
+            Building practical machine learning models, computer vision pipelines, and reliable
+            web applications—backed by hands-on Linux server administration and deployment
+            experience.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+
+            <a href="assets/resume/Nischal_Chauhan_Resume.pdf" download class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Ahmedabad, Gujarat, India</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              <span>Swaraa Tech Solutions</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Futuristic NC Monogram Visual -->
+        <div class="hero-visual reveal">
+          <div
+            class="avatar-frame"
+            id="nc-monogram-card"
+            role="img"
+            aria-label="Interactive futuristic NC monogram visual for Nischal Chauhan"
+          >
+            <div class="monogram-ambient" aria-hidden="true"></div>
+            <div class="monogram-cursor-glow" aria-hidden="true"></div>
+            <svg class="avatar-svg" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="aiGrad" x1="20" y1="20" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38BDF8" />
+                  <stop offset="50%" stop-color="#3B82F6" />
+                  <stop offset="100%" stop-color="#8B5CF6" />
+                </linearGradient>
+                <linearGradient id="flowGradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+                  <stop offset="50%" stop-color="#60A5FA" stop-opacity="1" />
+                  <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="coreFill" x1="75" y1="75" x2="185" y2="185" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="rgba(15, 23, 42, 0.96)" />
+                  <stop offset="100%" stop-color="rgba(11, 17, 32, 0.98)" />
+                </linearGradient>
+                <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(59, 130, 246, 0.42)" />
+                  <stop offset="55%" stop-color="rgba(139, 92, 246, 0.22)" />
+                  <stop offset="100%" stop-color="rgba(6, 9, 19, 0)" />
+                </radialGradient>
+                <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Ambient Core Glow -->
+              <circle class="core-aura" cx="130" cy="130" r="116" fill="url(#coreGlow)" />
+
+              <!-- Outer Rotating Orbital Ring -->
+              <g class="orbit-ring-outer">
+                <circle cx="130" cy="130" r="114" stroke="url(#aiGrad)" stroke-width="1.2" stroke-dasharray="4 8" opacity="0.6" />
+                <circle cx="130" cy="16" r="3" fill="#60A5FA" filter="url(#softGlow)" />
+                <circle cx="244" cy="130" r="3" fill="#A78BFA" filter="url(#softGlow)" />
+                <circle cx="130" cy="244" r="3" fill="#38BDF8" filter="url(#softGlow)" />
+                <circle cx="16" cy="130" r="3" fill="#8B5CF6" filter="url(#softGlow)" />
+              </g>
+
+              <!-- Inner Counter-Rotating Tech Arcs -->
+              <g class="orbit-ring-inner">
+                <circle cx="130" cy="130" r="94" stroke="url(#aiGrad)" stroke-width="1.5" stroke-dasharray="42 18 12 18" opacity="0.72" />
+              </g>
+
+              <!-- Geometric Hexagonal AI Frame -->
+              <polygon
+                points="130,42 206,86 206,174 130,218 54,174 54,86"
+                stroke="url(#aiGrad)"
+                stroke-width="1.35"
+                fill="rgba(15, 23, 42, 0.38)"
+                opacity="0.9"
+              />
+              <polygon
+                class="hex-flow"
+                points="130,42 206,86 206,174 130,218 54,174 54,86"
+                stroke="#38BDF8"
+                stroke-width="1.6"
+                fill="none"
+              />
+              <polygon
+                points="130,56 194,93 194,167 130,204 66,167 66,93"
+                stroke="rgba(148, 163, 184, 0.2)"
+                stroke-width="1"
+                fill="none"
+              />
+
+              <!-- Base Neural Network Connections -->
+              <g stroke-width="1.15" opacity="0.38">
+                <line x1="130" y1="42" x2="82" y2="96" stroke="#60A5FA" />
+                <line x1="130" y1="42" x2="178" y2="96" stroke="#A78BFA" />
+                <line x1="54" y1="86" x2="82" y2="96" stroke="#38BDF8" />
+                <line x1="206" y1="86" x2="178" y2="96" stroke="#8B5CF6" />
+                <line x1="54" y1="174" x2="82" y2="164" stroke="#60A5FA" />
+                <line x1="206" y1="174" x2="178" y2="164" stroke="#A78BFA" />
+                <line x1="130" y1="218" x2="82" y2="164" stroke="#3B82F6" />
+                <line x1="130" y1="218" x2="178" y2="164" stroke="#8B5CF6" />
+              </g>
+
+              <!-- Flowing Light Pulses Along Neural Connections -->
+              <g class="neural-flows" stroke-width="1.8" stroke-linecap="round">
+                <line class="neural-flow" x1="130" y1="42" x2="82" y2="96" stroke="#38BDF8" />
+                <line class="neural-flow neural-flow-alt" x1="130" y1="42" x2="178" y2="96" stroke="#A78BFA" />
+                <line class="neural-flow" x1="54" y1="86" x2="82" y2="96" stroke="#60A5FA" />
+                <line class="neural-flow neural-flow-alt" x1="206" y1="86" x2="178" y2="96" stroke="#C084FC" />
+                <line class="neural-flow" x1="54" y1="174" x2="82" y2="164" stroke="#38BDF8" />
+                <line class="neural-flow neural-flow-alt" x1="206" y1="174" x2="178" y2="164" stroke="#A78BFA" />
+                <line class="neural-flow" x1="130" y1="218" x2="82" y2="164" stroke="#60A5FA" />
+                <line class="neural-flow neural-flow-alt" x1="130" y1="218" x2="178" y2="164" stroke="#C084FC" />
+              </g>
+
+              <!-- Staggered Pulsing Neural Nodes -->
+              <g class="neural-nodes" filter="url(#softGlow)">
+                <circle class="neural-node" cx="130" cy="42" r="4.2" fill="#60A5FA" />
+                <circle class="neural-node" cx="206" cy="86" r="4" fill="#A78BFA" />
+                <circle class="neural-node" cx="206" cy="174" r="4" fill="#8B5CF6" />
+                <circle class="neural-node" cx="130" cy="218" r="4.2" fill="#A78BFA" />
+                <circle class="neural-node" cx="54" cy="174" r="4" fill="#3B82F6" />
+                <circle class="neural-node" cx="54" cy="86" r="4" fill="#38BDF8" />
+              </g>
+
+              <!-- Central Monogram Core -->
+              <circle class="monogram-core-ring" cx="130" cy="130" r="52" fill="url(#coreFill)" stroke="url(#aiGrad)" stroke-width="2.2" filter="url(#softGlow)" />
+              <circle cx="130" cy="130" r="45" stroke="rgba(148, 163, 184, 0.18)" stroke-width="1" />
+
+              <!-- Crisp NC Monogram -->
+              <text
+                x="130"
+                y="141"
+                text-anchor="middle"
+                fill="url(#aiGrad)"
+                font-family="JetBrains Mono, Inter, sans-serif"
+                font-size="34"
+                font-weight="700"
+                letter-spacing="2"
+                filter="url(#softGlow)"
+              >NC</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Me -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging AI/ML Engineering &amp; Reliable Deployment</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <p class="about-text">
+              I am an <strong>AI &amp; Python Developer</strong> based in
+              <strong>Ahmedabad, Gujarat, India</strong>, with a B.Tech in Machine Learning &amp;
+              Artificial Intelligence from Silver Oak University.
+            </p>
+            <p class="about-text">
+              My work spans developing machine learning and computer vision applications in Python,
+              building backend services with FastAPI and Flask, and managing production Linux
+              environments—including Apache/Nginx configuration and application deployment at
+              Swaraa Tech Solutions.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <p class="highlight-label">Primary Focus</p>
+                <p class="highlight-value">AI, Machine Learning &amp; Python</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <div>
+                <p class="highlight-label">Systems &amp; Deployment</p>
+                <p class="highlight-value">Linux, Apache/Nginx &amp; Cloud</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <p class="highlight-label">Location</p>
+                <p class="highlight-value">Ahmedabad, Gujarat, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies I Work With</h2>
+          <p class="section-subtitle">
+            Organized across programming languages, AI/ML frameworks, backend APIs, and server infrastructure.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-category reveal">
+            <div class="skill-category-header">
+              <div class="skill-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Programming Languages</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">SQL</li>
+              <li class="tag">Java</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-category reveal">
+            <div class="skill-category-header">
+              <div class="skill-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+              </div>
+              <h3 class="skill-category-title">AI, Machine Learning &amp; Data</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Machine Learning</li>
+              <li class="tag">TensorFlow</li>
+              <li class="tag">PyTorch</li>
+              <li class="tag">NLP</li>
+              <li class="tag">OpenCV</li>
+              <li class="tag">Pandas</li>
+              <li class="tag">NumPy</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-category reveal">
+            <div class="skill-category-header">
+              <div class="skill-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Backend &amp; Web Servers</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">FastAPI</li>
+              <li class="tag">Flask</li>
+              <li class="tag">Apache</li>
+              <li class="tag">Nginx</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-category reveal">
+            <div class="skill-category-header">
+              <div class="skill-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                  <line x1="6" y1="6" x2="6.01" y2="6" />
+                  <line x1="6" y1="18" x2="6.01" y2="18" />
+                </svg>
+              </div>
+              <h3 class="skill-category-title">DevOps, Cloud &amp; OS</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">Docker</li>
+              <li class="tag">AWS</li>
+              <li class="tag">Linux</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title">Selected AI &amp; Python Work</h2>
+          <p class="section-subtitle">
+            Applied projects focused on predictive modeling, computer vision, and automated detection.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass-card project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-index">01 / ML</span>
+              </div>
+              <h3 class="project-title">Student Performance Prediction</h3>
+              <p class="project-desc">
+                A machine learning workflow designed to analyze academic and behavioral factors to
+                predict student performance outcomes, helping identify learners who may benefit
+                from early academic support.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Machine Learning</li>
+                <li class="tag">Pandas</li>
+              </ul>
+              <a
+                href="https://github.com/Nischal-Chauhan/Student-Performance-Prediction"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-project"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-index">02 / CV</span>
+              </div>
+              <h3 class="project-title">Face Recognition Attendance System</h3>
+              <p class="project-desc">
+                An automated attendance solution powered by computer vision that detects and
+                recognizes faces from camera input to log attendance records accurately without
+                manual roll calls.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">OpenCV</li>
+                <li class="tag">Computer Vision</li>
+              </ul>
+              <span class="repo-status">Repository not available yet</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-index">03 / AI</span>
+              </div>
+              <h3 class="project-title">Safety Hazard Detection</h3>
+              <p class="project-desc">
+                A visual AI system built to detect potential safety hazards from image or video
+                feeds, supporting proactive monitoring and safer operational environments.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Deep Learning</li>
+                <li class="tag">OpenCV</li>
+              </ul>
+              <span class="repo-status">Repository not available yet</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Professional Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="glass-card timeline-item reveal">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Swaraa Tech Solutions</h3>
+              <span class="timeline-date">July 2025 – Present</span>
+            </div>
+            <p class="timeline-org">Web Development, Linux Administration &amp; Deployment</p>
+            <ul class="timeline-list">
+              <li>Website development and ongoing maintenance</li>
+              <li>Linux server administration and environment management</li>
+              <li>Apache and Nginx web server configuration</li>
+              <li>Application deployment and production readiness</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-card edu-card reveal">
+            <div class="timeline-header">
+              <h3 class="timeline-title">B.Tech in Machine Learning &amp; AI</h3>
+              <span class="timeline-date">2021 – 2025</span>
+            </div>
+            <p class="timeline-org">Silver Oak University</p>
+            <div class="edu-meta">
+              <span class="tag">CGPA: 7.67</span>
+            </div>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Diploma in Engineering</h3>
+              <span class="timeline-date">2021</span>
+            </div>
+            <p class="timeline-org">Khyati School of Engineering &mdash; Gujarat Technological University (GTU)</p>
+            <div class="edu-meta">
+              <span class="tag">Board CGPA: 8.24</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Certifications</span>
+          <h2 class="section-title">Workshops &amp; Credentials</h2>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">AI/ML for Geodata Analysis</h3>
+              <p class="cert-issuer">ISRO</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">Neural Network Workshop</h3>
+              <p class="cert-issuer">MNIT Jaipur</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">Deep Learning Workshop</h3>
+              <p class="cert-issuer">MNIT Jaipur</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">Advanced MS Excel</h3>
+              <p class="cert-issuer">Certification</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">CCC (Course on Computer Concepts)</h3>
+              <p class="cert-issuer">Certification</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="cert-title">Spoken English &amp; Personality Development</h3>
+              <p class="cert-issuer">Certification</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-card reveal">
+          <div>
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">
+              Open to AI &amp; Python development roles, machine learning collaborations, and backend
+              engineering opportunities.
+            </p>
+            <div class="hero-actions" style="margin-top: 1.5rem;">
+              <a href="mailto:chauhannischal311@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                Send Email
+              </a>
+              <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="chauhannischal311@gmail.com">
+                Copy Email
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <div>
+                <p class="contact-item-label">Email</p>
+                <a href="mailto:chauhannischal311@gmail.com" class="contact-item-value">
+                  chauhannischal311@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <div>
+                <p class="contact-item-label">Location</p>
+                <p class="contact-item-value">Ahmedabad, Gujarat, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Nischal Chauhan. All rights reserved.
+      </p>
+
+      <div class="footer-links" aria-label="Social Links">
+        <a
+          href="https://github.com/Nischal-Chauhan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          aria-label="Nischal Chauhan on GitHub"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+          GitHub
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/nischal-chauhan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          aria-label="Nischal Chauhan on LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+          LinkedIn
+        </a>
+
+        <a href="mailto:chauhannischal311@gmail.com" class="social-link" aria-label="Email Nischal Chauhan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modular Script Entry -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
