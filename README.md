@@ -4,7 +4,7 @@ A modern, responsive personal developer portfolio for **Nischal Chauhan**, an AI
 
 ## Live Demo
 
-- **Vercel Deployment:** `[Add your Vercel deployment URL here once deployed]`
+- **Vercel Deployment:** [https://nischal-portfolio-2026.vercel.app/](https://nischal-portfolio-2026.vercel.app/)
 
 ---
 
