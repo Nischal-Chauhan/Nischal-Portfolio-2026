@@ -1,6 +1,6 @@
-# Nischal Chauhan — AI & Python Developer Portfolio
+# Nischal Chauhan — AI & ML Developer Portfolio
 
-A modern, responsive personal developer portfolio for **Nischal Chauhan**, an AI & Python Developer based in Ahmedabad, Gujarat, India. Built with clean **HTML5**, **CSS3**, and **Vanilla JavaScript**, featuring a dark theme with electric blue and purple gradients, subtle glassmorphism, and an interactive futuristic `NC` monogram.
+A modern, responsive personal developer portfolio for **Nischal Chauhan**, an AI & ML Developer based in Ahmedabad, Gujarat, India. Built with clean **HTML5**, **CSS3**, and **Vanilla JavaScript**, featuring a dark theme with electric blue and purple gradients, subtle glassmorphism, and an interactive futuristic `NC` monogram.
 
 ## Live Demo
 
